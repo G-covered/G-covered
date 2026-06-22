@@ -8,9 +8,9 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-# 👨‍💻 Cybersecurity & IT Projects
+#  Cybersecurity & IT Projects
 
-## 🛡️ SEED Labs
+##  SEED Labs
 
 * Linux Security Labs
 * Network Security Labs
@@ -27,7 +27,7 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-## 🐧 Linux Practice & System Administration
+##  Linux Practice & System Administration
 
 * Linux command-line fundamentals
 * User and permission management
@@ -37,7 +37,7 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-## 🌐 Networking & Wireshark
+##  Networking & Wireshark
 
 * TCP/IP fundamentals
 * DNS and HTTP traffic analysis
@@ -46,7 +46,7 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-## 🧪 Home Lab
+##  Home Lab
 
 ### Tools Used
 
@@ -64,7 +64,7 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-# 📚 Currently Learning
+#  Currently Learning
 
 * Cybersecurity Fundamentals
 * Linux Administration
@@ -75,7 +75,7 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-# 🧰 Tools & Technologies
+#  Tools & Technologies
 
 * Linux
 * Kali Linux
@@ -88,7 +88,7 @@ I'm currently pursuing a Bachelor's in Computer Science and building hands-on ex
 
 ---
 
-# 📂 Featured Repositories
+#  Featured Repositories
 
 ## Linux Notes
 
@@ -108,7 +108,7 @@ Small Python utilities and beginner automation scripts.
 
 ---
 
-# 🎯 Career Goals
+#  Career Goals
 
 I'm currently seeking:
 
@@ -120,22 +120,10 @@ I'm currently seeking:
 
 ---
 
-# 🤝 Connect With Me
+#  Connect With Me
 
-* LinkedIn: [Your LinkedIn]
+* LinkedIn: https://www.linkedin.com/in/greg-tarusov4/
 * GitHub: [Your GitHub]
-
-<h2> Connect with me:</h2>
-
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-
-[twitter]: https://twitter.com/joshmadakor
-[youtube]: https://www.youtube.com/c/joshmadakor
-[instagram]: https://www.instagram.com/joshmadakor/
-[linkedin]: https://linkedin.com/in/joshmadakor
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
