@@ -123,8 +123,5 @@ I'm currently seeking:
 #  Connect With Me
 
 * LinkedIn: https://www.linkedin.com/in/greg-tarusov4/
-* GitHub: [Your GitHub]
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* GitHub: https://github.com/G-covered
 
